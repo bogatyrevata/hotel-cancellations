@@ -1,0 +1,17 @@
+{
+  "threshold": 0.33,
+  "excluded_features": [
+    "required_car_parking_spaces",
+    "total_of_special_requests",
+    "arrival_date_year",
+    "deposit_type",
+    "arrival_season"
+  ],
+  "hyperparameters": {
+    "learning_rate": 0.108,
+    "max_iter": 182,
+    "max_leaf_nodes": 62,
+    "min_samples_leaf": 32,
+    "l2_regularization": 2.83
+  }
+}
