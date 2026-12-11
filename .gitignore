@@ -3,8 +3,7 @@
 # данные
 data/raw/*.csv
 data/processed/*.csv
-#модели
-models/*.joblib
+
 
 #базовые файлы
 .venv/
